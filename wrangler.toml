@@ -16,3 +16,11 @@ persist = true
 enabled = false
 head_sampling_rate = 1
 persist = true
+
+{
+  // ...
+  "vars": {
+    "CHANNEL_ID": " -1002237918824"
+  },
+  // ...
+}
