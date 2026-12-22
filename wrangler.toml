@@ -1,7 +1,11 @@
 name = "mak3-7bot"
-main = "worker.js"
-compatibility_date = "2026-11-01"
-# ...
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+
+[[kv_namespaces]]
+binding = "CHAT_HISTORY"
+id = "74ff48f548954836bb7635c441ba02ef"
+
 [observability.logs]
 enabled = true
 head_sampling_rate = 1
@@ -12,7 +16,3 @@ persist = true
 enabled = false
 head_sampling_rate = 1
 persist = true
-
-[observability.issue_detection]
-enabled = false
-# ...
