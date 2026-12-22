@@ -19,6 +19,10 @@ persist = true
 
 # ...
 [vars]
+CARDS_CHANNEL_ID = "-1005860882249"
+CHANNEL_ID = " -1002237918824"
+CHANNEL_LINK = "https://t.me/qofpath"
+FIRST_CARD_MSG_ID = "2"
 CHANNEL_ID = " -1002237918824"
 # ...
 
