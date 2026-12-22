@@ -1,5 +1,5 @@
 name = "mak3-7bot"
-main = "src/index.js"
+main = "src/worker.js"
 compatibility_date = "2026-12-01"
 
 [[kv_namespaces]]
